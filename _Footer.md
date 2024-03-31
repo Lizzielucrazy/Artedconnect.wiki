@@ -1,0 +1,1 @@
+Lets come together and explore the world of art!
